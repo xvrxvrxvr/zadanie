@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,236 +9,172 @@
 </head>
 <body>
 
-<header>
+<header class="text-center text-white">
     <h1>Portal o Formule 1</h1>
     <p>Wszystko o najszybszych samochodach swiata</p>
 </header>
 
-<section class="container my-4 p-3 bg-white">
+<section class="bg-white" id="cytat">
     <h2>Ciekawostka dnia</h2>
-    <p class="cytat">Fun fact: bolid F1 potrafi jechac do gory nogami dzieki docisku aerodynamicznemu!</p>
+    <p class="cytat text-center fst-italic">Fun fact: bolid F1 potrafi jechac do gory nogami dzieki docisku aerodynamicznemu!</p>
 </section>
 
-<section class="container my-4 p-3 bg-white">
+<section class="bg-white" id="modni">
     <h2>Modni kierowcy</h2>
-    <p class="opis">Kierowcy, ktorzy sciagaja sie w F1 teraz</p>
-    <div class="row">
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="verstappen.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Max Verstappen</h5>
-                        <p class="card-text">Holender z Red Bulla, wielokrotny mistrz swiata.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="hamilton.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Lewis Hamilton</h5>
-                        <p class="card-text">Brytyjczyk z siedmioma tytulami, teraz w Ferrari.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="leclerc.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Charles Leclerc</h5>
-                        <p class="card-text">Kierowca z Monako, od lat jezdzi dla Ferrari.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="piastri.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Oscar Piastri</h5>
-                        <p class="card-text">Australijczyk z McLarena, bardzo szybki mlody kierowca.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="alonso.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Fernando Alonso</h5>
-                        <p class="card-text">Hiszpan, dwukrotny mistrz swiata, jezdzi do dzis.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="antonelli.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Kimi Antonelli</h5>
-                        <p class="card-text">Wloski kierowca Mercedesa, najmlodszy mistrz swiata w historii F1 (tytul w 2026 w wieku 20 lat).</p>
-                    </div>
-                </div>
-            </div>
+    <p class="opis text-center">Kierowcy, ktorzy sciagaja sie w F1 teraz</p>
+    <div class="lista">
+        <div class="karta text-center">
+            <img src="verstappen.jpg" alt="brak zdjecia">
+            <h3>Max Verstappen</h3>
+            <p>Holender z Red Bulla, ktory zadebiutowal w F1 w 2015 roku jako 17-latek. W latach 2021-2024 cztery razy z rzedu zostal mistrzem swiata. W 2026 zostal wicemistrzem, a w ostatnim wyscigu sezonu w Abu Dhabi wygral po ostrym wyprzedzaniu na przedostatnim okrazeniu.</p>
+            <p><b>Podia:</b> 141<br><b>Wygrane wyscigi:</b> 76<br><b>Tytuly WDC:</b> 4</p>
+        </div>
+        <div class="karta text-center">
+            <img src="hamilton.jpg" alt="brak zdjecia">
+            <h3>Lewis Hamilton</h3>
+            <p>Brytyjczyk, ktory zaczynal w McLarenie, a potem przez wiele lat jezdzil dla Mercedesa. Od 2025 jezdzi w Ferrari. W 2026 wygral swoj pierwszy wyscig dla Ferrari w Hiszpanii. Ma rekord liczby wygranych wyscigow, podiow i pole position w historii F1.</p>
+            <p><b>Podia:</b> 209<br><b>Wygrane wyscigi:</b> 106<br><b>Tytuly WDC:</b> 7</p>
+        </div>
+        <div class="karta text-center">
+            <img src="leclerc.jpg" alt="brak zdjecia">
+            <h3>Charles Leclerc</h3>
+            <p>Kierowca z Monako, w F1 od 2018 roku, a od 2019 w Ferrari. W 2024 wygral swoj domowy wyscig w Monako, jako pierwszy Monakijczyk od 1931 roku. W 2026 wygral Grand Prix Wielkiej Brytanii, ale nadal nie zdobyl tytulu mistrza swiata.</p>
+            <p><b>Podia:</b> 56<br><b>Wygrane wyscigi:</b> 9<br><b>Tytuly WDC:</b> 0</p>
+        </div>
+        <div class="karta text-center">
+            <img src="piastri.jpg" alt="brak zdjecia">
+            <h3>Oscar Piastri</h3>
+            <p>Australijczyk z McLarena, w F1 od 2023 roku. W 2025 wygral siedem wyscigow i dlugo prowadzil w mistrzostwach, ale skonczyl sezon na trzecim miejscu. W 2026 nie wygral zadnego wyscigu, ale na koniec sezonu stanal na podium trzy razy z rzedu.</p>
+            <p><b>Podia:</b> 31<br><b>Wygrane wyscigi:</b> 9<br><b>Tytuly WDC:</b> 0</p>
+        </div>
+        <div class="karta text-center">
+            <img src="alonso.jpg" alt="brak zdjecia">
+            <h3>Fernando Alonso</h3>
+            <p>Hiszpan, jeden z najbardziej doswiadczonych kierowcow w stawce. Tytuly mistrza zdobyl z Renault w 2005 i 2006 roku. W 2026 jezdzi w Aston Martinie z silnikami Hondy, a zespol ma nowego projektanta, Adriana Newey'a.</p>
+            <p><b>Podia:</b> 106<br><b>Wygrane wyscigi:</b> 32<br><b>Tytuly WDC:</b> 2</p>
+        </div>
+        <div class="karta text-center">
+            <img src="antonelli.jpg" alt="brak zdjecia">
+            <h3>Kimi Antonelli</h3>
+            <p>Wloch urodzony w Bolonii, w Mercedesie od 2025 roku. W 2026 wygral 10 wyscigow i zdobyl 442 punkty. W wieku 20 lat zostal najmlodszym mistrzem swiata w historii F1 i pierwszym Wlochem z tytulem od 1953 roku.</p>
+            <p><b>Podia:</b> 21<br><b>Wygrane wyscigi:</b> 10<br><b>Tytuly WDC:</b> 1</p>
+        </div>
     </div>
 </section>
 
-<section class="container my-4 p-3 bg-white">
+<section class="bg-white" id="legendy">
     <h3>Legendarni kierowcy</h3>
-    <p class="opis">Ikony F1, ktorzy juz nie jezdza</p>
-    <div class="row">
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="senna.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Ayrton Senna</h5>
-                        <p class="card-text">Brazylijski kierowca, trzykrotny mistrz swiata, legenda toru Monako.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="schumacher.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Michael Schumacher</h5>
-                        <p class="card-text">Siedmiokrotny mistrz swiata, jezdzil dla Ferrari i Benettona.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="prost.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Alain Prost</h5>
-                        <p class="card-text">Francuz, czterokrotny mistrz swiata, nazywany Profesorem.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="lauda.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Niki Lauda</h5>
-                        <p class="card-text">Austriak, trzykrotny mistrz swiata, przezyl straszny wypadek w 1976.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="hakkinen.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Mika Hakkinen</h5>
-                        <p class="card-text">Fin, dwukrotny mistrz swiata z lat 1998 i 1999, jezdzil dla McLarena.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="vettel.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Sebastian Vettel</h5>
-                        <p class="card-text">Czterokrotny mistrz swiata z lat 2010-2013.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="raikkonen.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Kimi Raikkonen</h5>
-                        <p class="card-text">Fin, mistrz swiata z 2007 roku z Ferrari.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3 mb-3">
-                <div class="card h-100 text-center">
-                    <img src="kubica.jpg" class="card-img-top zdjecie-kierowcy" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Robert Kubica</h5>
-                        <p class="card-text">Polak, ktory wygral Grand Prix Kanady w 2008 roku.</p>
-                    </div>
-                </div>
-            </div>
+    <p class="opis text-center">Ikony F1, ktorzy juz nie jezdza</p>
+    <div class="lista">
+        <div class="karta text-center">
+            <img src="senna.jpg" alt="brak zdjecia">
+            <h3>Ayrton Senna</h3>
+            <p>Brazylijczyk, ktory wygral tytuly w McLarenie w latach 1988, 1990 i 1991. Slynal z szybkosci w kwalifikacjach i z wielkiej rywalizacji z Alainem Prostem. Szesc razy wygral w Monako. Zginal w wypadku na torze Imola w 1994 roku.</p>
+            <p><b>Podia:</b> 80<br><b>Wygrane wyscigi:</b> 41<br><b>Tytuly WDC:</b> 3</p>
+        </div>
+        <div class="karta text-center">
+            <img src="schumacher.jpg" alt="brak zdjecia">
+            <h3>Michael Schumacher</h3>
+            <p>Niemiec, ktory tytuly zdobywal najpierw z Benettonem (1994 i 1995), a potem z Ferrari (2000-2004). Przez wiele lat mial rekord liczby wygranych. Zakonczyl kariere w 2006, a potem wrocil do F1 w Mercedesie w latach 2010-2012.</p>
+            <p><b>Podia:</b> 155<br><b>Wygrane wyscigi:</b> 91<br><b>Tytuly WDC:</b> 7</p>
+        </div>
+        <div class="karta text-center">
+            <img src="prost.jpg" alt="brak zdjecia">
+            <h3>Alain Prost</h3>
+            <p>Francuz nazywany Profesorem, bo jezdzil bardzo rozsadnie i taktycznie. Mistrzem swiata byl w latach 1985, 1986, 1989 i 1993. Jego rywalizacja z Senna w McLarenie jest jedna z najslynniejszych w historii F1.</p>
+            <p><b>Podia:</b> 106<br><b>Wygrane wyscigi:</b> 51<br><b>Tytuly WDC:</b> 4</p>
+        </div>
+        <div class="karta text-center">
+            <img src="lauda.jpg" alt="brak zdjecia">
+            <h3>Niki Lauda</h3>
+            <p>Austriak, mistrz swiata z Ferrari w 1975 i 1977 roku oraz z McLarenem w 1984. W 1976 mial straszny wypadek na Nurburgringu i dostal ciezkie oparzenia, ale wrocil do scigania po zaledwie kilku tygodniach.</p>
+            <p><b>Podia:</b> 54<br><b>Wygrane wyscigi:</b> 25<br><b>Tytuly WDC:</b> 3</p>
+        </div>
+        <div class="karta text-center">
+            <img src="hakkinen.jpg" alt="brak zdjecia">
+            <h3>Mika Hakkinen</h3>
+            <p>Fin, ktory jezdzil dla McLarena i byl glownym rywalem Michaela Schumachera. Mistrzem swiata zostal dwa razy z rzedu, w 1998 i 1999 roku. Zakonczyl kariere w F1 po sezonie 2001.</p>
+            <p><b>Podia:</b> 51<br><b>Wygrane wyscigi:</b> 20<br><b>Tytuly WDC:</b> 2</p>
+        </div>
+        <div class="karta text-center">
+            <img src="vettel.jpg" alt="brak zdjecia">
+            <h3>Sebastian Vettel</h3>
+            <p>Niemiec, ktory z Red Bullem zdobyl cztery tytuly z rzedu w latach 2010-2013. Do 2026 roku byl najmlodszym mistrzem swiata w historii F1. Jezdzil tez dla Ferrari i Aston Martina, a kariere zakonczyl po sezonie 2022.</p>
+            <p><b>Podia:</b> 122<br><b>Wygrane wyscigi:</b> 53<br><b>Tytuly WDC:</b> 4</p>
+        </div>
+        <div class="karta text-center">
+            <img src="raikkonen.jpg" alt="brak zdjecia">
+            <h3>Kimi Raikkonen</h3>
+            <p>Fin nazywany Iceman, bo byl bardzo spokojny i malomowny. Tytul mistrza swiata zdobyl w 2007 roku z Ferrari, wygrywajac o jeden punkt. Skonczyl kariere po sezonie 2021 w zespole Alfa Romeo.</p>
+            <p><b>Podia:</b> 103<br><b>Wygrane wyscigi:</b> 21<br><b>Tytuly WDC:</b> 1</p>
+        </div>
+        <div class="karta text-center">
+            <img src="kubica.jpg" alt="brak zdjecia">
+            <h3>Robert Kubica</h3>
+            <p>Polak, jedyny w historii F1 kierowca z Polski, ktory wygral wyscig. Zwyciestwo odniosl w Kanadzie w 2008 roku w BMW Sauber. Po ciezkim wypadku w rajdzie w 2011 roku wrocil do F1 dopiero w 2019 roku w Williamsie.</p>
+            <p><b>Podia:</b> 12<br><b>Wygrane wyscigi:</b> 1<br><b>Tytuly WDC:</b> 0</p>
+        </div>
     </div>
 </section>
 
-<section class="container my-4 p-3 bg-white">
+<section class="bg-white" id="druzyny">
     <h2>Zmiany nazw druzyn</h2>
-    <p class="opis">Wiele zespolow F1 zmienialo wlasciciela i nazwe</p>
-    <div class="row">
-            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                <div class="card h-100">
-                    <img src="astonmartin.jpg" class="card-img-top zdjecie-druzyny" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Aston Martin</h5>
-                        <p class="card-text">Jordan (1991-2005) -> Midland (2006) -> Spyker (2007) -> Force India (2008-2018) -> Racing Point (2019-2020) -> Aston Martin (od 2021)</p>
-                        <p class="card-text"><b>Zmian nazwy: 5</b></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                <div class="card h-100">
-                    <img src="alpine.jpg" class="card-img-top zdjecie-druzyny" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Alpine</h5>
-                        <p class="card-text">Toleman (1981-1985) -> Benetton (1986-2001) -> Renault (2002-2011) -> Lotus (2012-2015) -> Renault (2016-2020) -> Alpine (od 2021)</p>
-                        <p class="card-text"><b>Zmian nazwy: 5</b></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                <div class="card h-100">
-                    <img src="racingbulls.jpg" class="card-img-top zdjecie-druzyny" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Racing Bulls</h5>
-                        <p class="card-text">Minardi (1985-2005) -> Toro Rosso (2006-2019) -> AlphaTauri (2020-2023) -> RB (2024) -> Racing Bulls (od 2025)</p>
-                        <p class="card-text"><b>Zmian nazwy: 4</b></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                <div class="card h-100">
-                    <img src="redbull.jpg" class="card-img-top zdjecie-druzyny" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Red Bull</h5>
-                        <p class="card-text">Stewart (1997-1999) -> Jaguar (2000-2004) -> Red Bull (od 2005)</p>
-                        <p class="card-text"><b>Zmian nazwy: 2</b></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                <div class="card h-100">
-                    <img src="mercedes.jpg" class="card-img-top zdjecie-druzyny" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Mercedes</h5>
-                        <p class="card-text">Tyrrell (1970-1998) -> BAR (1999-2005) -> Honda (2006-2008) -> Brawn (2009) -> Mercedes (od 2010)</p>
-                        <p class="card-text"><b>Zmian nazwy: 4</b></p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4 mb-3">
-                <div class="card h-100">
-                    <img src="audi.jpg" class="card-img-top zdjecie-druzyny" alt="brak zdjecia">
-                    <div class="card-body">
-                        <h5 class="card-title">Audi (Sauber)</h5>
-                        <p class="card-text">Sauber (1993-2005) -> BMW Sauber (2006-2009) -> Sauber (2010-2018) -> Alfa Romeo (2019-2023) -> Kick Sauber (2024-2025) -> Audi (od 2026)</p>
-                        <p class="card-text"><b>Zmian nazwy: 5</b></p>
-                    </div>
-                </div>
-            </div>
+    <p class="opis text-center">Wiele zespolow F1 zmienialo wlasciciela i nazwe</p>
+    <div class="lista">
+        <div class="druzyna">
+            <img src="astonmartin.jpg" alt="brak zdjecia">
+            <h3>Aston Martin</h3>
+            <p>Jordan (1991-2005) -> Midland (2006) -> Spyker (2007) -> Force India (2008-2018) -> Racing Point (2019-2020) -> Aston Martin (od 2021)</p>
+            <p><b>Zmian nazwy: 5</b></p>
+            <p><b>Tytuly WCC:</b> 0</p>
+        </div>
+        <div class="druzyna">
+            <img src="alpine.jpg" alt="brak zdjecia">
+            <h3>Alpine</h3>
+            <p>Toleman (1981-1985) -> Benetton (1986-2001) -> Renault (2002-2011) -> Lotus (2012-2015) -> Renault (2016-2020) -> Alpine (od 2021)</p>
+            <p><b>Zmian nazwy: 5</b></p>
+            <p><b>Tytuly WCC:</b> 3 (Benetton 1995, Renault 2005 i 2006)</p>
+        </div>
+        <div class="druzyna">
+            <img src="racingbulls.jpg" alt="brak zdjecia">
+            <h3>Racing Bulls</h3>
+            <p>Minardi (1985-2005) -> Toro Rosso (2006-2019) -> AlphaTauri (2020-2023) -> RB (2024) -> Racing Bulls (od 2025)</p>
+            <p><b>Zmian nazwy: 4</b></p>
+            <p><b>Tytuly WCC:</b> 0</p>
+        </div>
+        <div class="druzyna">
+            <img src="redbull.jpg" alt="brak zdjecia">
+            <h3>Red Bull</h3>
+            <p>Stewart (1997-1999) -> Jaguar (2000-2004) -> Red Bull (od 2005)</p>
+            <p><b>Zmian nazwy: 2</b></p>
+            <p><b>Tytuly WCC:</b> 6 (2010-2013, 2022, 2023)</p>
+        </div>
+        <div class="druzyna">
+            <img src="mercedes.jpg" alt="brak zdjecia">
+            <h3>Mercedes</h3>
+            <p>Tyrrell (1970-1998) -> BAR (1999-2005) -> Honda (2006-2008) -> Brawn (2009) -> Mercedes (od 2010)</p>
+            <p><b>Zmian nazwy: 4</b></p>
+            <p><b>Tytuly WCC:</b> 9 (2014-2021 i 2026), plus tytul z 2009 roku jako Brawn</p>
+        </div>
+        <div class="druzyna">
+            <img src="audi.jpg" alt="brak zdjecia">
+            <h3>Audi (Sauber)</h3>
+            <p>Sauber (1993-2005) -> BMW Sauber (2006-2009) -> Sauber (2010-2018) -> Alfa Romeo (2019-2023) -> Kick Sauber (2024-2025) -> Audi (od 2026)</p>
+            <p><b>Zmian nazwy: 5</b></p>
+            <p><b>Tytuly WCC:</b> 0</p>
+        </div>
     </div>
 </section>
 
-<section class="container my-4 p-3 bg-white">
+<section class="bg-white" id="logowanie">
     <h2>Logowanie</h2>
-    <form class="row g-2">
-        <div class="col-12 col-sm-6 col-md-4">
-            <input type="text" class="form-control" name="login" placeholder="Wpisz swoj login" required>
-        </div>
-        <div class="col-auto">
-            <button type="submit" class="btn btn-secondary">Zaloguj się</button>
-        </div>
+    <form>
+        <input type="text" name="login" placeholder="Wpisz swoj login" required>
+        <button type="submit">Zaloguj się</button>
     </form>
 </section>
 
-<footer>
+<footer class="text-center text-white">
     <p>Strona o F1 - projekt szkolny 2026</p>
 </footer>
 
